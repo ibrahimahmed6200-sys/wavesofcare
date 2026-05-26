@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Waves Of Care</string>
+    <string name="welcome_image">Welcome Image</string>
+    <string name="login_image">Login Image</string>
+    <string name="welcome_medico">Welcome to Medico</string>
+    <string name="smart_healthcare">Smart healthcare for a better tomorrow</string>
+    <string name="login_account">Login to your Account</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="or_text">or</string>
+    <string name="continue_with">Continue With</string>
+    <string name="facebook">Facebook</string>
+    <string name="google">Google</string>
+    <string name="login">Login</string>
+
+    <string name="signup_text">Don&apos;t have an Account?</string>
+
+    <string name="next">Next</string>
+    <string name="caring">Caring for your health anytime, anywhere</string>
+    <string name="logo_image">App Logo</string>
+    <string name="choose_location">Choose Location</string>
+    <string name="choose_your_location">Choose Your Location</string>
+    <string name="select_location">Select Location</string>
+
+    <string name="home">Home</string>
+    <string name="cart">Cart</string>
+    <string name="search">Search</string>
+    <string name="history">History</string>
+    <string name="profile">Profile</string>
+
+    <string name="bell_image">Bell</string>
+    <string name="medicine_name">Medicine Name</string>
+
+    <string name="price_5">$5</string>
+
+    <string name="description">
+        Vitamins are essential nutrients that support the body’s normal growth,
+        immunity and overall health. Vitamin medicines help prevent or treat
+        deficiencies, ensuring proper functioning of organs and boosting energy levels.
+    </string>
+
+    <string name="buy_again_medicine_image">Buy Again Medicine</string>
+    <string name="recent_buy">Recent Buy</string>
+    <string name="explore_your_medicines">Explore Your Medicines</string>
+
+    <string name="provide_best_diningExperience">
+        To provide you with the best dining experience, we need your permission
+        to access your device location. By enabling location services, we can
+        offer personalized restaurant recommendations, accurate delivery estimates,
+        and ensure a seamless food delivery experience.
+    </string>
+
+    <string name="your_health_our_priority_connecting_you_to_better_healthcare">
+        Your health, our priority. Connecting you to better healthcare.
+    </string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
